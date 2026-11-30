@@ -13,14 +13,14 @@
     "10.1109/TII.2026.3722552",
     "10.1038/s41598-026-69513-3"
   ],
-  "publicationsUpdatedAt": "2026-11-23",
+  "publicationsUpdatedAt": "2026-11-30",
   "publications": [
     {
       "title": "Cross-Edge-Validated Tool Condition Monitoring via Joint Natural-Frequency and Damping-Ratio Tracking of Cutting Vibration",
       "journal": "IEEE Transactions on Industrial Informatics",
       "year": "2026",
       "authors": "M Nouioua, AAD Sarhan, I Chekalil, V Swaminathan, PKM P, et al.",
-      "citations": "New",
+      "citations": "1",
       "link": "https://doi.org/10.1109/tii.2026.3722552"
     },
     {
@@ -32,11 +32,19 @@
       "link": "https://doi.org/10.1038/s41598-026-69513-3"
     },
     {
+      "title": "Energy-aware decision support for dry turning of Inconel 718 using specific cutting energy and uncertainty-aware machine learning",
+      "journal": "Int. J. of Advanced Manufacturing Technology",
+      "year": "2026",
+      "authors": "M Nouioua, MA Yallese, S Belhadi, I Kouahla, Imran, et al.",
+      "citations": "New",
+      "link": "https://doi.org/10.1007/s00170-026-19628-8"
+    },
+    {
       "title": "A machine learning prediction–optimisation framework for dry turning of grey cast iron to enhance machinability and prolong tool life: A comparative study of hybrid DNN, SVM and decision tree",
       "journal": "Ironmaking & Steelmaking Processes Products and Applications",
       "year": "2026",
       "authors": "A Laouissi, K Safi, M Nouioua, Y Chetbani, MA Yallese, et al.",
-      "citations": "New",
+      "citations": "1",
       "link": "https://doi.org/10.1177/03019233261469994"
     },
     {
@@ -76,7 +84,7 @@
       "journal": "Materials Today Communications",
       "year": "2026",
       "authors": "M Nouioua, I Chekalil, Imran, V Swaminathan, RM Khan, et al.",
-      "citations": "1",
+      "citations": "2",
       "link": "https://doi.org/10.1016/j.mtcomm.2026.115825"
     },
     {
@@ -84,7 +92,7 @@
       "journal": "Int. J. of Advanced Manufacturing Technology",
       "year": "2026",
       "authors": "N Djouambi, MA Yallese, M Kaddeche, A Maoudj, A Khellaf, et al.",
-      "citations": "New",
+      "citations": "1",
       "link": "https://doi.org/10.1007/s00170-026-18556-x"
     },
     {
@@ -94,14 +102,6 @@
       "authors": "V Swaminathan, I Chekalil, A Alsheghri, MF Saffiudeen, S Khan, et al.",
       "citations": "New",
       "link": "https://doi.org/10.1016/j.rineng.2026.111524"
-    },
-    {
-      "title": "SPINDER: an open-source 18-DoF hexapod robot with hierarchical central pattern generator control and analytic inverse kinematics",
-      "journal": "Scientific Reports",
-      "year": "2026",
-      "authors": "A Maoudj, AA Saputra, B Brahmi, M Nouioua",
-      "citations": "2",
-      "link": "https://doi.org/10.1038/s41598-026-56856-0"
     },
     {
       "title": "Predictive modeling and multi-response optimization of technological parameters in turning of Polyoxymethylene polymer (POM C) using RSM and desirability function",
@@ -116,7 +116,7 @@
       "journal": "Proc. IMechE Part C: J. Mechanical Engineering Science",
       "year": "2019",
       "authors": "A Zerti, MA Yallese, O Zerti, M Nouioua, R Khettabi",
-      "citations": "97",
+      "citations": "94",
       "link": "https://doi.org/10.1177/0954406218820557"
     },
     {
@@ -124,7 +124,7 @@
       "journal": "Int. J. of Advanced Manufacturing Technology",
       "year": "2017",
       "authors": "M Nouioua, MA Yallese, R Khettabi, S Belhadi, ML Bouhalais, et al.",
-      "citations": "91",
+      "citations": "89",
       "link": "https://doi.org/10.1007/s00170-017-0589-2"
     },
     {
@@ -132,7 +132,7 @@
       "journal": "Int. J. of Advanced Manufacturing Technology",
       "year": "2017",
       "authors": "A Chabbi, MA Yallese, M Nouioua, I Meddour, T Mabrouki, et al.",
-      "citations": "85",
+      "citations": "83",
       "link": "https://doi.org/10.1007/s00170-016-9858-8"
     },
     {
@@ -147,7 +147,7 @@
       "title": "Comparative assessment of machining environments (dry, wet and MQL) in hard turning of AISI 4140 steel with CC6050 tools",
       "journal": "Int. J. of Advanced Manufacturing Technology",
       "year": "2019",
-      "authors": "M Elbah, H Laouici, S Benlahmidi, M Nouioua, M Yallese",
+      "authors": "M Elbah, H Laouici, S Benlahmidi, M Nouioua, MA Yallese",
       "citations": "53",
       "link": "https://doi.org/10.1007/s00170-019-04403-9"
     },
@@ -172,7 +172,7 @@
       "journal": "Int. J. of Advanced Manufacturing Technology",
       "year": "2022",
       "authors": "I Kouahla, MA Yallese, S Belhadi, K Safi, M Nouioua",
-      "citations": "34",
+      "citations": "35",
       "link": "https://doi.org/10.1007/s00170-022-09988-2"
     },
     {
