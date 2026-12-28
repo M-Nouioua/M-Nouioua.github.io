@@ -13,7 +13,7 @@
     "10.1109/TII.2026.3722552",
     "10.1038/s41598-026-69513-3"
   ],
-  "publicationsUpdatedAt": "2026-12-21",
+  "publicationsUpdatedAt": "2026-12-28",
   "publications": [
     {
       "title": "Cross-Edge-Validated Tool Condition Monitoring via Joint Natural-Frequency and Damping-Ratio Tracking of Cutting Vibration",
@@ -30,6 +30,14 @@
       "authors": "M Nouioua, AAD Sarhan, HM Al-Qahtani, S Bashmal, A Laouissi",
       "citations": "New",
       "link": "https://doi.org/10.1038/s41598-026-69513-3"
+    },
+    {
+      "title": "Advances and Challenges in Drilling Fibre-Reinforced Polymer Composites: Hole Quality and Its Measurement",
+      "journal": "Materials",
+      "year": "2026",
+      "authors": "A Laouissi, M Bronis, M Nouioua",
+      "citations": "New",
+      "link": "https://doi.org/10.3390/ma0004784784"
     },
     {
       "title": "Quantitative microstructural homogenisation and hardness evolution in shielded metal arc welding-welded AISI 1005 steel after subcritical post-weld heat treatment",
@@ -96,19 +104,11 @@
       "link": "https://doi.org/10.1007/s00170-026-18960-3"
     },
     {
-      "title": "How spindle speed and feed rate control PMMA micro-milling: baseline process optimization toward micro-milling of PMMA/GNP nanocomposites",
-      "journal": "Int. J. of Advanced Manufacturing Technology",
-      "year": "2026",
-      "authors": "S Rawal, AAD Sarhan, AM Sidpara, M Nouioua",
-      "citations": "1",
-      "link": "https://doi.org/10.1007/s00170-026-18860-6"
-    },
-    {
       "title": "Predictive modeling and multi-response optimization of technological parameters in turning of Polyoxymethylene polymer (POM C) using RSM and desirability function",
       "journal": "Measurement",
       "year": "2016",
       "authors": "A Chabbi, MA Yallese, I Meddour, M Nouioua, T Mabrouki, et al.",
-      "citations": "140",
+      "citations": "141",
       "link": "https://doi.org/10.1016/j.measurement.2016.09.043"
     },
     {
@@ -116,7 +116,7 @@
       "journal": "Proc. IMechE Part C: J. Mechanical Engineering Science",
       "year": "2019",
       "authors": "A Zerti, MA Yallese, O Zerti, M Nouioua, R Khettabi",
-      "citations": "98",
+      "citations": "99",
       "link": "https://doi.org/10.1177/0954406218820557"
     },
     {
